@@ -13,6 +13,9 @@ import {
   Bell,
   ChevronDown,
   Search,
+  ShoppingBag,
+  Tag,
+  Receipt,
 } from "lucide-react";
 import {
   Sidebar,
@@ -49,11 +52,22 @@ const MAIN_NAV = [
   },
   { label: "Users", to: "/dashboard/admin/users", icon: Users },
   { label: "Courses", to: "/dashboard/admin/courses", icon: BookOpen },
+  {
+    label: "Shop products",
+    to: "/dashboard/admin/shop/products",
+    icon: ShoppingBag,
+  },
+  {
+    label: "Shop categories",
+    to: "/dashboard/admin/shop/categories",
+    icon: Tag,
+  },
   { label: "Payments", to: "/dashboard/admin/payments", icon: CreditCard },
   { label: "Certificates", to: "/dashboard/admin/certificates", icon: Award },
   { label: "Careers", to: "/dashboard/admin/careers", icon: Briefcase },
   { label: "CMS", to: "/dashboard/admin/cms", icon: FileText },
   { label: "Analytics", to: "/dashboard/admin/analytics", icon: BarChart2 },
+  { label: "Shop orders", to: "/dashboard/admin/shop/orders", icon: Receipt },
 ];
 
 const ACCOUNT_NAV = [

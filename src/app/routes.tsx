@@ -43,6 +43,11 @@ import Shop from "./pages/Shop";
 import ProductPage from "./pages/ProductPage";
 import Cart from "./pages/Cart";
 import { ShareCardModal } from "./components/ShareCardModal";
+import ShopCategories from "./pages/dashboard/admin/ShopCategories";
+import ShopProducts from "./pages/dashboard/admin/ShopProducts";
+import ProductBuilder from "./pages/dashboard/admin/ProductBuilder";
+import ShopOrders from "./pages/dashboard/admin/ShopOrders";
+import StudentLiveClasses from "./pages/dashboard/student/LiveClasses";
 
 /* Resolve the article body by slug; the page handles a missing post. */
 function BlogPostRoute() {
@@ -130,10 +135,7 @@ export const router = createBrowserRouter([
           { index: true, Component: StudentOverview },
           { path: "courses", Component: MyCourses },
           { path: "browse", Component: BrowseCourses },
-          {
-            path: "live-classes",
-            Component: () => <DashboardStub label="Live classes" />,
-          },
+          { path: "live-classes", Component: StudentLiveClasses },
           {
             path: "assessments",
             Component: () => <DashboardStub label="Assessments" />,
@@ -212,6 +214,11 @@ export const router = createBrowserRouter([
             path: "settings",
             Component: () => <DashboardStub label="Settings" />,
           },
+          { path: "shop/categories", Component: ShopCategories },
+          { path: "shop/products", Component: ShopProducts },
+          { path: "shop/products/new", Component: ProductBuilder },
+          { path: "shop/products/:productId/edit", Component: ProductBuilder },
+          { path: "shop/orders", Component: ShopOrders },
         ],
       },
     ],
